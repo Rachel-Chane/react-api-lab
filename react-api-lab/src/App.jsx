@@ -144,3 +144,24 @@ const styles = {
   fallback: { display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh', fontSize: '18px', fontFamily: 'sans-serif', color: '#475569' },
   fallbackError: { display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh', fontSize: '18px', fontFamily: 'sans-serif', color: '#ef4444', fontWeight: 'bold' }
 };
+import React from 'react';
+import FakeStore from './FakeStore';
+
+function App() {
+  return (
+    <div style={{ backgroundColor: '#f5f6f9', minHeight: '100vh', padding: '25px 10px' }}>
+      <header style={{ textAlign: 'center', marginBottom: '25px', fontFamily: 'sans-serif' }}>
+        <h1 style={{ color: '#FF7300', margin: 0, fontWeight: '700', letterSpacing: '-0.5px' }}>
+          🛒 Fake Store
+        </h1>
+        <p style={{ color: '#555', margin: '6px 0 0 0', fontSize: '14px' }}>
+          Global Wholesaler Distribution Framework
+        </p>
+      </header>
+      
+      <FakeStore />
+    </div>
+  );
+}
+
+export default App;
